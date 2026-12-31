@@ -1,0 +1,15 @@
+.venv/
+private/
+*.db*
+*.sqlite*
+*.pt
+*.pth
+*.zip
+*.parquet
+.env*
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+*.log
+.DS_Store
