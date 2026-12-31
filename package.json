@@ -1,0 +1,14 @@
+{
+  "name": "sortcurrent",
+  "version": "0.1.0",
+  "description": "Evidence-linked material recognition and human review",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Mustafa ElSherif",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node stream/server.mjs"
+  }
+}
