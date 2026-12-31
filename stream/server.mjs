@@ -1,3 +1,4 @@
+import {publish} from './static.mjs'
 import {createServer} from 'node:http'
 import {mkdirSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
@@ -46,7 +47,7 @@ export function createLine(file, serve=(req,res)=>res.writeHead(404).end()) {
 if(process.argv[1]===fileURLToPath(import.meta.url)) {
   process.umask(0o077)
   mkdirSync('private',{recursive:true})
-  const app=createLine('private/line.sqlite')
+  const app=createLine('private/line.sqlite', publish())
   const port=Number(process.env.PORT || 4380)
   app.listen(port,'127.0.0.1',()=>console.log('SortCurrent at http://127.0.0.1:'+app.address().port))
 }
