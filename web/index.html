@@ -88,7 +88,23 @@
   <div class="samples"><h3>Try a sample</h3><p>These photos are hand-picked. The field study reports results across the full test set.</p>
     <div class="strip" id="choices"></div></div>
 </section>
-<section id="queue" class="wrap page" hidden></section>
+<section id="queue" class="wrap page" hidden>
+  <div class="intro row"><h2>Review queue</h2><button class="link" id="resetAll">Clear list</button></div>
+  <div class="replay">
+    <div><h3>Replay a mixed load</h3><p>Run 15 recorded photos through the live model. Sample descriptions use New York City rules.</p>
+    <progress id="playbar" value="0" max="15" aria-label="Sample replay"></progress>
+    <div id="playing" role="status">0 of 15 images</div></div>
+    <button id="play" class="button">Start replay <span>→</span></button>
+  </div>
+  <p id="queueNote" role="status">Your review list lives in this tab. Reloading clears it.</p>
+  <div class="queueControls">
+    <label>Review slots<select id="budget"><option>1</option><option selected>3</option><option>5</option><option>10</option><option>25</option></select></label>
+    <label>Show<select id="filter"><option value="all">All cases</option><option value="waiting">Waiting</option><option value="chosen">Next up</option><option value="closed">Reviewed</option></select></label>
+    <p id="summary"></p>
+  </div>
+  <div id="cases"></div>
+  <p class="credit">Images from <a href="samples/CREDITS.txt">RealWaste and TrashNet</a>. Your corrections stay separate from training.</p>
+</section>
 <section id="study" class="wrap page" hidden></section>
 </main>
 <noscript>Enable JavaScript to run the local model and inspect the study.</noscript>

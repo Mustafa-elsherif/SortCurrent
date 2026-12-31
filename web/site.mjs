@@ -1,3 +1,4 @@
+import {queue} from './queue.mjs'
 import {camera} from './camera.mjs'
 import {advice} from './guidance.mjs'
 import {desk} from './desk.mjs'
@@ -32,5 +33,6 @@ function route(){
 }
 window.addEventListener('hashchange',route)
 route()
-const board=desk(gallery,advice())
+const reviews=queue(gallery)
+const board=desk(gallery,advice(reviews.add))
 camera(board)

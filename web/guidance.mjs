@@ -39,7 +39,7 @@ export function advice(enqueue) {
   $('saveCase').hidden=!enqueue
   $('saveCase').onclick=()=>{
     if(!current || !enqueue)return
-    enqueue(current,sample)
+    if(!enqueue(current,sample)){$("saveCase").textContent="Review list full";return}
     $('saveCase').textContent='Added to review'
     $('saveCase').disabled=true
   }
