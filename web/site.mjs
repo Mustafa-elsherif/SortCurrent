@@ -1,3 +1,4 @@
+import {advice} from './guidance.mjs'
 import {desk} from './desk.mjs'
 const $ = id=>document.getElementById(id)
 const gallery = await fetch('samples.json').then(r=>r.json())
@@ -30,4 +31,4 @@ function route(){
 }
 window.addEventListener('hashchange',route)
 route()
-const board=desk(gallery)
+const board=desk(gallery,advice())

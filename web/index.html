@@ -69,7 +69,18 @@
       <h3 id="result" role="status">Ready to inspect</h3>
       <p id="message">Only five materials are supported. An unfamiliar object can still get a high score.</p>
       <div id="scores"></div>
-      <div id="advice"></div>
+      <div id="advice" hidden>
+  <h3>Check the local rule</h3>
+  <p>Household guidance only. Confirm the object yourself. Never use this tool for dangerous items.</p>
+  <div class="formrow">
+    <label>City<select id="city"><option value="NYC">New York City</option><option value="SEA">Seattle</option></select></label>
+    <label>Item description<input id="item" maxlength="96" autocomplete="off" list="items" placeholder="e.g. glass jar"></label>
+  </div>
+  <datalist id="items"></datalist>
+  <div id="answer" aria-live="polite"></div>
+  <details><summary>How the three agents decided</summary><div id="trace"></div></details>
+  <button class="button" id="saveCase">Add to review</button>
+</div>
     </div>
   </div>
   <div class="samples"><h3>Try a sample</h3><p>These photos are hand-picked. The field study reports results across the full test set.</p>
