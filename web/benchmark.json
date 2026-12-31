@@ -1,0 +1,17 @@
+{
+  "physical": 10010000,
+  "unique": 10000000,
+  "retries": 10000,
+  "late": 250000,
+  "errors": 2123141,
+  "naiveOnTime": 9750000,
+  "windows": 1667,
+  "synthetic": true,
+  "duckdb": "1.4.4",
+  "threads": 3,
+  "engineMemorySetting": "512MB",
+  "writeSeconds": 3.733,
+  "readSeconds": 1.58,
+  "eventsPerSecond": 6327444,
+  "parquetBytes": 46520193
+}
