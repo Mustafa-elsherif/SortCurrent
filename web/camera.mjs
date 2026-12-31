@@ -1,16 +1,42 @@
-import {$} from './desk.mjs'
+import {watchFrames} from './core/live.mjs'
+import {$,examine,pct} from './desk.mjs'
 import {captureSession,snapshot} from './core/camera.mjs'
 
 export function camera(board) {
   const video=$('video'), button=$('camera')
   const session=captureSession(opts=>navigator.mediaDevices.getUserMedia(opts),video)
+  const watch=watchFrames(signal=>examine(video,signal),obs=>{
+    if(obs.state==='unavailable') {
+      $('live').textContent='Live scores'
+      $('result').textContent='Live scores unavailable. Try a single capture.'
+    } else {
+      $('result').textContent=obs.state==='retake'?'Adjust the lighting':
+        'Live · '+obs.material+' · '+pct(obs.confidence)
+      $('message').textContent='Only the current score is shown. Capture one frame to check the item and its local rule.'
+    }
+  })
+  function pauseScores(){
+    watch.stop()
+    $('live').textContent='Live scores'
+  }
+  $('live').onclick=()=>{
+    if(watch.running()){
+      pauseScores()
+      $('result').textContent='Frame one item, then capture'
+    }else{
+      $('live').textContent='Pause scores'
+      $('result').textContent='Loading live scores…'
+      watch.start()
+    }
+  }
   let epoch=0
   function stop(){
     epoch++
+    pauseScores()
     session.stop()
     video.hidden=true
     button.hidden=false
-    $('cancel').hidden=$('snap').hidden=true
+    $('cancel').hidden=$('live').hidden=$('snap').hidden=true
     $('choose').disabled=false
     $('preview').hidden=$('preview').width===1 || $('empty').hidden===false
   }
@@ -28,7 +54,7 @@ export function camera(board) {
     try {
       if(!await session.start())return
       video.hidden=false
-      $('snap').hidden=false
+      $('live').hidden=$('snap').hidden=false
       $('result').textContent='Frame one item, then capture'
     }catch{
       if(id!==epoch)return
@@ -40,6 +66,7 @@ export function camera(board) {
   $('snap').onclick=async()=>{
     const id=epoch
     try {
+      pauseScores()
       const pending=snapshot(video)
       session.stop()
       const blob=await pending

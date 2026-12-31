@@ -43,6 +43,31 @@ def exercise(url, local):
         expect(page.locator("#result")).to_contain_text("Metal")
         page.click('#clear')
         expect(page.locator('#preview')).to_be_hidden()
+        if local:
+            # Serve a real licensed image through a test-only browser media stream.
+            page.evaluate("""async () => {
+              const c = document.createElement('canvas')
+              c.width = c.height = 524
+              const photo = new Image()
+              photo.src='samples/3285.jpg'
+              await photo.decode()
+              const paint=()=>c.getContext('2d').drawImage(photo,0,0,524,524)
+              paint()
+              navigator.mediaDevices.getUserMedia=async opts=>{
+                if(opts.audio!==false) throw Error('Audio forbidden')
+                window.testVideo=c.captureStream(8)
+                window.frameTimer=setInterval(paint,125)
+                return window.testVideo
+              }
+            }""")
+            page.click('#camera')
+            page.click('#live')
+            expect(page.locator('#result')).to_contain_text('Live · metal',timeout=20000)
+            page.click('#snap')
+            expect(page.locator('#result')).to_contain_text('Metal')
+            assert page.evaluate("window.testVideo.getTracks().every(t=>t.readyState==='ended')")
+            page.evaluate('clearInterval(window.frameTimer)')
+            page.click('#clear')
         assert all(method=='GET' and urlsplit(u).netloc==urlsplit(url).netloc
                    and 'secret' not in u for method,u in requests), requests
         print('WASM, local file and citation checks passed',flush=True)

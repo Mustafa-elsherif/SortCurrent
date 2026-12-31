@@ -19,3 +19,9 @@ A client can subscribe to GET /api/stream with a Last-Event-ID header. Messages 
 ## Regenerate screenshots
 
 Use the environment in [the reproduction guide](../research/environment.md), then run python tools/screens.py from the repository root. All screenshots use the running application and local sample images. See [attribution](../NOTICE.md).
+
+## Live scores
+
+Start **Use camera** and allow video. Choose **Live scores** to sample the current frame between predictions. The loop waits for each prediction before requesting another. **Pause scores** stops inference while retaining the camera preview. **Capture** stops all camera tracks, evaluates a single still frame and opens item confirmation. **Cancel** closes the stream without retaining a frame. Live scores do not populate the review journal automatically.
+
+The browser test streams a RealWaste image from a synthetic canvas video track. It exercises the inference path and checks that capture ends every track. Device permission prompts and physical camera performance need device-specific acceptance testing.
