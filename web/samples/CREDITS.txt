@@ -1,0 +1,10 @@
+Field photographs © Sam Single, Saeid Iranmanesh and Raad Raad (2023).
+RealWaste. UCI Machine Learning Repository.
+https://doi.org/10.24432/C5SS4G • CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Studio photographs from TrashNet by Gary Thung and Mindy Yang.
+https://github.com/garythung/trashnet • MIT, see LICENSE.txt.
+
+Re-encoded as JPEG with metadata removed. Original archive paths and photo credits
+by domain are in ../samples.json. Descriptions are illustrative user-supplied
+context, separate from the original material labels. Neither dataset endorses this app.

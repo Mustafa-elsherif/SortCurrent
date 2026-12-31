@@ -1,0 +1,137 @@
+[
+  {
+    "id": 3285,
+    "title": "Green drink can",
+    "item": "soda can",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Metal/Metal_111.jpg",
+    "label": "metal",
+    "sha256": "64dd46296749f590013c9b1c2eb89ecc3b3172f0f3e15b7cc11e13d53b97867a"
+  },
+  {
+    "id": 2406,
+    "title": "Folded box",
+    "item": "cardboard box",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Cardboard/Cardboard_113.jpg",
+    "label": "cardboard",
+    "sha256": "76164faab85e1b01537f92980236411e9b44f70341a1b1897b5b2042f3e4841e"
+  },
+  {
+    "id": 2877,
+    "title": "Glass jar",
+    "item": "glass jar",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Glass/Glass_122.jpg",
+    "label": "glass",
+    "sha256": "cf09e4b0b0985e5eda3931e46e021d01e48eed495ed73e7f3c20a42de9ae1b78"
+  },
+  {
+    "id": 4089,
+    "title": "Folded sheet",
+    "item": "office paper",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Paper/Paper_124.jpg",
+    "label": "paper",
+    "sha256": "c81ad2fb64af9a4aecefeca5e1be00993371332fcf2fdada0b9d0cf651eb3924"
+  },
+  {
+    "id": 4591,
+    "title": "Drink bottle",
+    "item": "plastic bottle",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Plastic/Plastic_126.jpg",
+    "label": "plastic",
+    "sha256": "f3c5ad69799c45aa26c86185ca06726e7f1ad57ce611066c9999a14185d3a0dd"
+  },
+  {
+    "id": 3313,
+    "title": "Food can",
+    "item": "tin can",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Metal/Metal_137.jpg",
+    "label": "metal",
+    "sha256": "1ffa0c03715a23b4c559ec8d82e0b73d29c91a6b69aebe84313dc7eae9c70211"
+  },
+  {
+    "id": 2412,
+    "title": "Printed package",
+    "item": "",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Cardboard/Cardboard_119.jpg",
+    "label": "cardboard",
+    "sha256": "5cf6ad4d03f2ff49336c88e8c24c9882c1c51b39be56420104ee8ccc2fcbc105"
+  },
+  {
+    "id": 2890,
+    "title": "Dark bottle",
+    "item": "glass bottle",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Glass/Glass_134.jpg",
+    "label": "glass",
+    "sha256": "568d1b7994153514f3641c9ba94e7401eac74dd75e15e449e564c0816f4057cb"
+  },
+  {
+    "id": 4096,
+    "title": "Crumpled sheet",
+    "item": "office paper",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Paper/Paper_130.jpg",
+    "label": "paper",
+    "sha256": "e20cad410451bc56987f4d91f7354a691efcc8746161503afb8038b76d067068"
+  },
+  {
+    "id": 4569,
+    "title": "Black tray",
+    "item": "",
+    "domain": "field",
+    "source": "realwaste-main/RealWaste/Plastic/Plastic_106.jpg",
+    "label": "plastic",
+    "sha256": "4b02f65487a97feec1df9a2814b9b2826bc244c6cb07259bd918b75357da3806"
+  },
+  {
+    "id": 906,
+    "title": "Crushed can",
+    "item": "soda can",
+    "domain": "studio",
+    "source": "dataset-resized/metal/metal100.jpg",
+    "label": "metal",
+    "sha256": "a8020935b6011ca4519b35055bc07991adf243aee40f62a491538fd0c5bc64ae"
+  },
+  {
+    "id": 462,
+    "title": "Green bottle",
+    "item": "glass bottle",
+    "domain": "studio",
+    "source": "dataset-resized/glass/glass152.jpg",
+    "label": "glass",
+    "sha256": "105352eea754b1b585311038f3fd208b901cbd3be31a1f6ad18dbd84ac84519d"
+  },
+  {
+    "id": 1910,
+    "title": "Water bottle",
+    "item": "plastic bottle",
+    "domain": "studio",
+    "source": "dataset-resized/plastic/plastic100.jpg",
+    "label": "plastic",
+    "sha256": "5709b774f5c7870fc82e7b7e506685d6a1b78b9cd833d4a7ec265a90b9efc137"
+  },
+  {
+    "id": 1320,
+    "title": "Printed pages",
+    "item": "magazine",
+    "domain": "studio",
+    "source": "dataset-resized/paper/paper104.jpg",
+    "label": "paper",
+    "sha256": "eecc48ce1c552d0fd17659d950e931b7e34a2a1f911126af158b7756f66a1e0c"
+  },
+  {
+    "id": 51,
+    "title": "Torn board",
+    "item": "",
+    "domain": "studio",
+    "source": "dataset-resized/cardboard/cardboard145.jpg",
+    "label": "cardboard",
+    "sha256": "c70a33aa5a78687bf4a260243f4eb2143469a8c9dd42f8e88307f8bb6b0759bd"
+  }
+]
