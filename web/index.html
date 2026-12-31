@@ -106,7 +106,28 @@
   <div id="cases"></div>
   <p class="credit">Images from <a href="samples/CREDITS.txt">RealWaste and TrashNet</a>. Your corrections stay separate from training.</p>
 </section>
-<section id="study" class="wrap page" hidden></section>
+<section id="study" class="wrap page" hidden>
+  <div class="researchCover">
+    <div>
+      <p class="eyebrow"><i></i> Field study</p>
+      <h2>Does the model travel?</h2>
+      <p class="dek">An object on a clean board and an item arriving at a landfill can look very different. We measured the cost of that change.</p>
+      <a class="link" href="https://github.com/Mustafa-elsherif/SortCurrent/tree/main/research">Inspect the data <span>→</span></a>
+    </div>
+    <figure><img src="media/jose.jpg" alt="Compressed PET bottle bales in San Jose"><figcaption class="credit">San Jose · <a href="https://commons.wikimedia.org/wiki/File:Bales_of_PET_bottles_stacked.jpg">Grendelkhan</a>, CC BY-SA 4.0</figcaption></figure>
+  </div>
+  <article class="chapter">
+    <div><p class="eyebrow">01 &nbsp; / &nbsp; Domain shift</p><h3>Training conditions matter</h3>
+    <p>Choose a test set to compare three versions of one network. All use the same five labels.</p>
+    <label>Test setting<select id="domain"><option value="field">RealWaste · field</option><option value="studio">TrashNet · studio</option></select></label></div>
+    <div><h3 id="accuracyTitle">Accuracy</h3>
+      <div id="accuracy" aria-live="polite"></div>
+      <p id="domainText"></p>
+      <details><summary>Errors by material · fine-tuned model</summary>
+        <div class="scroll" tabindex="0"><table id="matrix"></table></div></details>
+    </div>
+  </article>
+</section>
 </main>
 <noscript>Enable JavaScript to run the local model and inspect the study.</noscript>
 <footer class="wrap"><span>SortCurrent &nbsp; / &nbsp; Mustafa ElSherif</span>

@@ -133,3 +133,26 @@ summary{cursor:pointer;font-weight:600}
   .case img{width:72px;height:72px}.case strong{font-size:15px}.case small{overflow-wrap:anywhere}
   .queueControls{gap:14px}.queueControls p{margin-left:0;width:100%}
 }
+.researchCover,.chapter{display:grid;grid-template-columns:2fr 3fr;gap:9%;padding:52px 0}
+.researchCover{align-items:center;grid-template-columns:1fr 1fr;gap:7%}
+.researchCover figure{margin:0}
+.researchCover img{width:100%;aspect-ratio:1.85;object-fit:cover;border-radius:8px;display:block}
+.researchCover .credit{margin-top:8px}
+.researchCover h2{font-size:clamp(44px,5.4vw,84px);letter-spacing:-.07em}
+.chapter{border-top:1px solid var(--line)}
+.chapter>div{min-width:0}
+.chapter p:not(.eyebrow){color:var(--muted);max-width:65ch}
+.chapter .eyebrow{margin-bottom:16px}
+.chapter select{max-width:310px}
+.experiment{margin:22px 0}
+.experiment progress{height:15px;display:block;margin-top:7px}
+.experiment strong{font-family:Space,Arial,sans-serif;font-size:20px;letter-spacing:-.035em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-transform:capitalize}
+.diagonal{background:#e6f2cf;font-weight:650}
+caption{margin:12px 0;text-align:left}
+@media(max-width:760px){
+  .chapter,.researchCover{grid-template-columns:1fr;gap:24px;padding:32px 0}
+  .experiment .row{flex-wrap:nowrap}
+}

@@ -1,3 +1,4 @@
+import {study} from './study.mjs'
 import {bridge} from './bridge.mjs'
 import {exportLedger} from './core/export.mjs'
 import {queue} from './queue.mjs'
@@ -47,3 +48,4 @@ $('download').onclick=()=>{
   link.click()
   setTimeout(()=>URL.revokeObjectURL(url),1000)
 }
+study()
