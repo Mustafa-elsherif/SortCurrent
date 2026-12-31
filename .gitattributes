@@ -1,0 +1,5 @@
+*.onnx binary
+*.wasm binary
+*.jpg binary
+*.woff2 binary
+web/vendor/* linguist-vendored -diff
