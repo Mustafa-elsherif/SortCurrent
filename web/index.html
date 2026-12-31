@@ -23,7 +23,7 @@
     <a href="#queue">Review <span id="counter">0</span></a>
     <a href="#study">Field study</a>
   </nav>
-  <a class="external" href="https://github.com/Mustafa-elsherif/SortCurrent" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+  <a class="external" href="https://github.com/Mustafa-elsherif/SortCurrent" target="_blank" rel="noopener">GitHub <span aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
 </header>
 <main id="main" tabindex="-1">
 <section id="home" class="wrap page">
@@ -32,7 +32,7 @@
       <p class="eyebrow"><i></i> Material inspection</p>
       <h1>What goes<br>where<span>?</span></h1>
       <p class="dek">Identify a material from a photo. Check local recycling rules and flag the items that need a second look.</p>
-      <div class="actions"><a class="button" href="#inspect">Inspect a photo <span>↗</span></a>
+      <div class="actions"><a class="button" href="#inspect">Inspect a photo <span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
         <a class="link" href="#study">See the results <span>→</span></a></div>
       <p class="privacy"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="4" y="8" width="12" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2M10 12v3"/></svg>Photos stay on your device</p>
     </div>
@@ -49,7 +49,32 @@
     <p class="credit">Field photographs by Single, Iranmanesh &amp; Raad · <a href="https://doi.org/10.24432/C5SS4G">RealWaste</a>, CC BY 4.0</p>
   </section>
 </section>
-<section id="inspect" class="wrap page" hidden></section>
+<section id="inspect" class="wrap page" hidden>
+  <div class="intro row"><h2>Inspection desk</h2><button id="clear" class="link">Clear photo ×</button></div>
+  <div class="desk">
+    <div>
+      <div class="plate" id="drop">
+        <canvas id="preview" aria-label="Current photograph" hidden></canvas>
+        <div id="empty"><h3>Start with one object</h3>
+          <p>Drop a photo here or try a field sample below.</p><small>JPEG or PNG · 10 MB · up to 20 MP</small></div>
+      </div>
+      <div class="tools actions">
+        <input type="file" id="upload" accept="image/jpeg,image/png" hidden>
+        <button class="button" id="choose">Choose photo</button>
+        <span class="privacy">Local inference only</span>
+      </div>
+    </div>
+    <div class="findings">
+      <p class="eyebrow"><i></i> Inspector</p>
+      <h3 id="result" role="status">Ready to inspect</h3>
+      <p id="message">Only five materials are supported. An unfamiliar object can still get a high score.</p>
+      <div id="scores"></div>
+      <div id="advice"></div>
+    </div>
+  </div>
+  <div class="samples"><h3>Try a sample</h3><p>These photos are hand-picked. The field study reports results across the full test set.</p>
+    <div class="strip" id="choices"></div></div>
+</section>
 <section id="queue" class="wrap page" hidden></section>
 <section id="study" class="wrap page" hidden></section>
 </main>
