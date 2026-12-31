@@ -1,0 +1,83 @@
+{
+  "total": 490,
+  "errors": 104,
+  "groups": 486,
+  "pairedDeltaRecall95": [
+    -0.03773584905660377,
+    0.06862745098039216
+  ],
+  "budgets": [
+    {
+      "fraction": 0.05,
+      "budget": 24,
+      "randomExpected": 5.093877551020408,
+      "confidence": 12,
+      "shift": 10,
+      "deferredErrors": 94,
+      "residual": 0.2017167381974249
+    },
+    {
+      "fraction": 0.1,
+      "budget": 49,
+      "randomExpected": 10.4,
+      "confidence": 24,
+      "shift": 28,
+      "deferredErrors": 76,
+      "residual": 0.17233560090702948
+    },
+    {
+      "fraction": 0.15,
+      "budget": 73,
+      "randomExpected": 15.493877551020407,
+      "confidence": 34,
+      "shift": 37,
+      "deferredErrors": 67,
+      "residual": 0.1606714628297362
+    },
+    {
+      "fraction": 0.2,
+      "budget": 98,
+      "randomExpected": 20.8,
+      "confidence": 46,
+      "shift": 47,
+      "deferredErrors": 57,
+      "residual": 0.14540816326530612
+    },
+    {
+      "fraction": 0.25,
+      "budget": 122,
+      "randomExpected": 25.89387755102041,
+      "confidence": 59,
+      "shift": 57,
+      "deferredErrors": 47,
+      "residual": 0.12771739130434784
+    },
+    {
+      "fraction": 0.3,
+      "budget": 147,
+      "randomExpected": 31.2,
+      "confidence": 68,
+      "shift": 69,
+      "deferredErrors": 35,
+      "residual": 0.10204081632653061
+    },
+    {
+      "fraction": 0.4,
+      "budget": 196,
+      "randomExpected": 41.6,
+      "confidence": 81,
+      "shift": 82,
+      "deferredErrors": 22,
+      "residual": 0.07482993197278912
+    },
+    {
+      "fraction": 0.5,
+      "budget": 245,
+      "randomExpected": 52,
+      "confidence": 90,
+      "shift": 95,
+      "deferredErrors": 9,
+      "residual": 0.036734693877551024
+    }
+  ]
+}
