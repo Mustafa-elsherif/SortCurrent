@@ -1,0 +1,7 @@
+{
+  "file": "material.onnx",
+  "bytes": 1874619,
+  "samples": 32,
+  "max_logit_error": 1.6689300537109375e-06,
+  "sha256": "10b0b777dce9111fe5638f3f98c74585f36ba17cb76b3698553e04af4a8f4ec4"
+}
