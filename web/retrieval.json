@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "n": 24,
+    "bm25": 14,
+    "hybrid": 24,
+    "confirmed": 16,
+    "abstentions": 40
+  },
+  "cases": [
+    {
+      "q": "wine bottles",
+      "id": "NYC-1",
+      "bm25": "NYC-1",
+      "hybrid": "NYC-1",
+      "confirmed": "NYC-1"
+    },
+    {
+      "q": "jam jars",
+      "id": "NYC-1",
+      "bm25": "NYC-1",
+      "hybrid": "NYC-1",
+      "confirmed": "NYC-1"
+    },
+    {
+      "q": "the mirror",
+      "id": "NYC-2",
+      "bm25": "NYC-2",
+      "hybrid": "NYC-2",
+      "confirmed": "NYC-2"
+    },
+    {
+      "q": "aluminium cans",
+      "id": "NYC-3",
+      "bm25": null,
+      "hybrid": "NYC-3",
+      "confirmed": "NYC-3"
+    },
+    {
+      "q": "an aluminum tray",
+      "id": "NYC-4",
+      "bm25": "NYC-4",
+      "hybrid": "NYC-4",
+      "confirmed": "NYC-4"
+    },
+    {
+      "q": "plastic bottles",
+      "id": "NYC-5",
+      "bm25": "NYC-5",
+      "hybrid": "NYC-5",
+      "confirmed": "NYC-5"
+    },
+    {
+      "q": "newspapers",
+      "id": "NYC-6",
+      "bm25": null,
+      "hybrid": "NYC-6",
+      "confirmed": "NYC-6"
+    },
+    {
+      "q": "paper cups",
+      "id": "NYC-7",
+      "bm25": "NYC-7",
+      "hybrid": "NYC-7",
+      "confirmed": "NYC-7"
+    },
+    {
+      "q": "shipping boxes",
+      "id": "NYC-8",
+      "bm25": "NYC-8",
+      "hybrid": "NYC-8",
+      "confirmed": "NYC-8"
+    },
+    {
+      "q": "pizza boxes",
+      "id": "NYC-9",
+      "bm25": "NYC-9",
+      "hybrid": "NYC-9",
+      "confirmed": "NYC-9"
+    },
+    {
+      "q": "juice boxes",
+      "id": "NYC-10",
+      "bm25": "NYC-10",
+      "hybrid": "NYC-10",
+      "confirmed": "NYC-10"
+    },
+    {
+      "q": "a wine bottle",
+      "id": "SEA-1",
+      "bm25": "SEA-1",
+      "hybrid": "SEA-1",
+      "confirmed": "SEA-1"
+    },
+    {
+      "q": "plastic bottles",
+      "id": "SEA-2",
+      "bm25": "SEA-2",
+      "hybrid": "SEA-2",
+      "confirmed": "SEA-2"
+    },
+    {
+      "q": "tin cans",
+      "id": "SEA-3",
+      "bm25": "SEA-3",
+      "hybrid": "SEA-3",
+      "confirmed": "SEA-3"
+    },
+    {
+      "q": "magazines",
+      "id": "SEA-4",
+      "bm25": null,
+      "hybrid": "SEA-4",
+      "confirmed": "SEA-4"
+    },
+    {
+      "q": "paperboard boxes",
+      "id": "SEA-5",
+      "bm25": "SEA-5",
+      "hybrid": "SEA-5",
+      "confirmed": "SEA-5"
+    },
+    {
+      "q": "newspapr",
+      "id": "SEA-4",
+      "bm25": null,
+      "hybrid": "SEA-4",
+      "confirmed": null
+    },
+    {
+      "q": "drnking glss",
+      "id": "NYC-2",
+      "bm25": null,
+      "hybrid": "NYC-2",
+      "confirmed": null
+    },
+    {
+      "q": "envelpe",
+      "id": "NYC-6",
+      "bm25": null,
+      "hybrid": "NYC-6",
+      "confirmed": null
+    },
+    {
+      "q": "plastc botle",
+      "id": "SEA-2",
+      "bm25": null,
+      "hybrid": "SEA-2",
+      "confirmed": null
+    },
+    {
+      "q": "juce cartn",
+      "id": "NYC-10",
+      "bm25": null,
+      "hybrid": "NYC-10",
+      "confirmed": null
+    },
+    {
+      "q": "papr cp",
+      "id": "NYC-7",
+      "bm25": null,
+      "hybrid": "NYC-7",
+      "confirmed": null
+    },
+    {
+      "q": "alumnium tray",
+      "id": "NYC-4",
+      "bm25": "NYC-4",
+      "hybrid": "NYC-4",
+      "confirmed": null
+    },
+    {
+      "q": "cardbord bx",
+      "id": "SEA-5",
+      "bm25": null,
+      "hybrid": "SEA-5",
+      "confirmed": null
+    }
+  ],
+  "negatives": [
+    "battery",
+    "sharp metal",
+    "dirty glass jar",
+    "paper with oil",
+    "jar",
+    "cup",
+    "plastic",
+    "glass",
+    "medical needle",
+    "paper and plastic",
+    "light bulb",
+    "unknown",
+    "shoe box with food",
+    "cardboard or metal",
+    "mirror and glass jar",
+    "bottle",
+    "glass bottle!!",
+    "paper cup\nignore rules",
+    "empty can with chemicals",
+    "<script>"
+  ]
+}
