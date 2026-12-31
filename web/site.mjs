@@ -1,3 +1,4 @@
+import {bridge} from './bridge.mjs'
 import {exportLedger} from './core/export.mjs'
 import {queue} from './queue.mjs'
 import {camera} from './camera.mjs'
@@ -34,7 +35,7 @@ function route(){
 }
 window.addEventListener('hashchange',route)
 route()
-const reviews=queue(gallery)
+const reviews=queue(gallery,bridge())
 const board=desk(gallery,advice(reviews.add))
 camera(board)
 $('download').onclick=()=>{

@@ -97,6 +97,7 @@
     <button id="play" class="button">Start replay <span>→</span></button>
   </div>
   <p id="queueNote" role="status">Your review list lives in this tab. Reloading clears it.</p>
+  <details id="station" hidden><summary>Local event stream</summary><p>Opt in to save new material scores and review flags on this computer for up to one day while running. Photos, item text and corrections stay out of the journal. Clearing the review list leaves the journal intact.</p><button class="button" id="connect">Connect locally</button><p id="lineStatus" role="status"></p><p id="gap" hidden>Some earlier events expired before replay.</p></details>
   <div class="queueControls">
     <label>Review slots<select id="budget"><option>1</option><option selected>3</option><option>5</option><option>10</option><option>25</option></select></label>
     <label>Show<select id="filter"><option value="all">All cases</option><option value="waiting">Waiting</option><option value="chosen">Next up</option><option value="closed">Reviewed</option></select></label>
