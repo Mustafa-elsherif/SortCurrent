@@ -15,3 +15,16 @@ class Replay(unittest.TestCase):
                                            [str(p/'*.parquet')]).fetchone(), (2014,2011))
                 with self.assertRaises(FileExistsError):
                     generate(db,p,1)
+
+    def test_no_lost_or_double_counted_events_across_minute_boundaries(self):
+        from field.windows import rollup
+        with TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            with connect(p) as db:
+                generate(db,p,6001,2500)
+                stats,counts = rollup(db,p)
+                self.assertEqual(stats['unique'],6001)
+                self.assertEqual(stats['late'],151)
+                self.assertEqual(stats['retries'],7)
+                self.assertEqual(stats['windows'],2)
+                self.assertEqual(sum(v for (m,_),v in counts.items() if m==1),1)
