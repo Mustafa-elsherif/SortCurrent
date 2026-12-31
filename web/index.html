@@ -127,6 +127,32 @@
         <div class="scroll" tabindex="0"><table id="matrix"></table></div></details>
     </div>
   </article>
+  <article class="chapter">
+    <div><p class="eyebrow">02 &nbsp; / &nbsp; Human review</p><h3>Which mistakes surface first?</h3>
+      <p>Compare policies on the same 490 field images. Each policy gets the same number of review slots.</p>
+      <label>Share of images reviewed<select id="fraction"></select></label></div>
+    <div>
+      <h3 id="budgetTitle"></h3><div id="comparison" aria-live="polite"></div>
+      <p id="remaining"></p><p id="interval"></p>
+      <details><summary>What counts as a catch?</summary><p>A catch means a mislabeled photo reached the reviewer. The calculation assumes a person can spot every presented error. No operator trial was conducted. The random bar shows the expected number over random samples. Rule conflicts and image visibility are excluded here to isolate visual ranking.</p></details>
+    </div>
+  </article>
+  <article class="chapter">
+    <div><p class="eyebrow">03 &nbsp; / &nbsp; Evidence</p><h3>Finding a rule is only the first step</h3>
+      <p>Try one of the recorded queries. A misspelling may find a strong candidate, but the response still requires explicit confirmation.</p>
+      <label>Retrieval probe<select id="probe"></select></label>
+      <p id="probeResult" aria-live="polite"></p>
+    </div>
+    <div><h3>Matching the expected rule</h3><div id="retrieval"></div>
+      <p id="grounded"></p>
+      <p>These authored regression cases test two cities. They do not estimate real-world search accuracy.</p>
+    </div>
+  </article>
+  <article class="chapter">
+    <div><p class="eyebrow">04 &nbsp; / &nbsp; Data engineering</p><h3>Stress test the event stream</h3>
+      <p>Replay uses synthetic timing and resampled predictions. These counts describe a local DuckDB run. They do not represent site traffic or items recycled.</p></div>
+    <div><h3>Event-time reconciliation</h3><div id="scale"></div><p id="runtime"></p></div>
+  </article>
 </section>
 </main>
 <noscript>Enable JavaScript to run the local model and inspect the study.</noscript>

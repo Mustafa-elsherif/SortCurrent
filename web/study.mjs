@@ -50,5 +50,47 @@ async function domains() {
   draw()
 }
 export function study(){
+  Promise.all([evaluateQueue(),evidence(),scale()]).catch(()=>{$("budgetTitle").textContent="Some measurements are unavailable. Reload to try again."})
   domains().catch(()=>{$('domainText').textContent='Reload to retrieve the results.'})
+}
+
+async function evaluateQueue(){
+  const {errors,budgets,pairedDeltaRecall95:ci}=await read('queue')
+  const select=$('fraction')
+  for(const [i,r] of budgets.entries())select.add(new Option(Math.round(100*r.fraction)+'% · '+r.budget+' photos',i))
+  select.value='3'
+  select.onchange=()=>{
+    const r=budgets[Number(select.value)]
+    $('budgetTitle').textContent='Errors caught out of '+errors
+    $('comparison').replaceChildren(
+      bar('Random selection',r.randomExpected,errors,r.randomExpected.toFixed(1)),
+      bar('Lowest confidence',r.confidence,errors,r.confidence),
+      bar('Confidence + view shift',r.shift,errors,r.shift))
+    $('remaining').textContent=r.deferredErrors+' errors remain outside the combined queue. The error rate among unreviewed photos is '+pct(r.residual)+'.'
+    $('interval').textContent=r.fraction===0.2?'The extra catch is inconclusive. The paired bootstrap interval for the recall difference spans '+(100*ci[0]).toFixed(1)+' to +'+(100*ci[1]).toFixed(1)+' percentage points.':'Review volume is a decision for operators. The benchmark is offline.'
+  }
+  select.onchange()
+}
+
+async function evidence(){
+  const {summary:s,cases}=await read('retrieval')
+  $('retrieval').replaceChildren(bar('BM25 only',s.bm25,s.n,s.bm25+' / '+s.n),
+    bar('BM25 + trigrams',s.hybrid,s.n,s.hybrid+' / '+s.n))
+  $('grounded').textContent=s.confirmed+' queries cleared the confirmation gate. The system withheld answers on all '+s.abstentions+' separate negative probes.'
+  const select=$('probe')
+  for(const [i,c] of cases.entries())select.add(new Option(c.id.split('-')[0]+' · '+c.q,i))
+  select.value='16'
+  select.onchange=()=>{
+    const c=cases[Number(select.value)]
+    $('probeResult').textContent='Expected '+c.id+' · BM25 '+(c.bm25??'no hit')+' · hybrid '+(c.hybrid??'no hit')+' · '+(c.confirmed?'alias confirmed':'confirmation required')
+  }
+  select.onchange()
+}
+
+async function scale(){
+  const run=await read('benchmark')
+  const fmt=n=>n.toLocaleString('en-US')
+  $('scale').replaceChildren(bar('Two-minute cutoff',run.naiveOnTime,run.unique,fmt(run.naiveOnTime)),
+    bar('Reconciled',run.unique,run.unique,fmt(run.unique)))
+  $('runtime').textContent=fmt(run.late)+' late records recovered and '+fmt(run.retries)+' retries suppressed across '+fmt(run.windows)+' one-minute windows. The scan and aggregation took '+run.readSeconds+' seconds. This excludes inference and ingestion.'
 }
