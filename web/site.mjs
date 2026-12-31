@@ -1,3 +1,4 @@
+import {camera} from './camera.mjs'
 import {advice} from './guidance.mjs'
 import {desk} from './desk.mjs'
 const $ = id=>document.getElementById(id)
@@ -32,3 +33,4 @@ function route(){
 window.addEventListener('hashchange',route)
 route()
 const board=desk(gallery,advice())
+camera(board)

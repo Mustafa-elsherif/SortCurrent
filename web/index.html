@@ -55,12 +55,14 @@
     <div>
       <div class="plate" id="drop">
         <canvas id="preview" aria-label="Current photograph" hidden></canvas>
+        <video id="video" muted playsinline hidden></video>
         <div id="empty"><h3>Start with one object</h3>
           <p>Drop a photo here or try a field sample below.</p><small>JPEG or PNG · 10 MB · up to 20 MP</small></div>
       </div>
       <div class="tools actions">
         <input type="file" id="upload" accept="image/jpeg,image/png" hidden>
         <button class="button" id="choose">Choose photo</button>
+        <button class="link" id="camera">Use camera</button><button id="snap" hidden class="button">Capture</button><button id="cancel" hidden class="link">Cancel</button>
         <span class="privacy">Local inference only</span>
       </div>
     </div>
