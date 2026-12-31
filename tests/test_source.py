@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from vision.source import fetch
+from vision.source import fetch, SOURCES
 
 
 class Integrity(unittest.TestCase):
@@ -9,4 +9,4 @@ class Integrity(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             (Path(d)/'trash.zip').write_bytes(b'tampered')
             with self.assertRaises(ValueError):
-                fetch(Path(d))
+                fetch(Path(d), {"trash.zip": SOURCES["trash.zip"]})

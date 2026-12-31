@@ -6,6 +6,10 @@ import urllib.request
 from pathlib import Path
 
 SOURCES = {
+    "real.zip": (
+        "https://archive.ics.uci.edu/static/public/908/realwaste.zip",
+        "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3",
+    ),
     "trash.zip": (
         "https://raw.githubusercontent.com/garythung/trashnet/master/data/dataset-resized.zip",
         "0bf472790f8b20e5c950d5b5012a9d38af0d3392efd65f8ce171334fc16b07c2",
