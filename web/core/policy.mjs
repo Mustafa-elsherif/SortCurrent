@@ -1,3 +1,4 @@
+import { seattle } from './seattle.mjs'
 // Editorial summaries. Scope is household sorting, never industrial acceptance.
 const ny = 'https://www.nyc.gov/site/dsny/collection/get-rid-of/'
 const mixed = ny + 'metal-glass-plastic-cartons.page'
@@ -23,4 +24,4 @@ export function cards(city, records) {
       stream, condition, source, checked: '2026-12-31' }))
 }
 
-export const corpus = Object.freeze([...cards('NYC', nyc)])
+export const corpus = Object.freeze([...cards('NYC', nyc), ...cards('SEA', seattle)])

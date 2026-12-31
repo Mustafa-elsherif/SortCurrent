@@ -14,3 +14,10 @@ test('ordinary glassware cannot inherit the container rule', () => {
   assert.notEqual(match('drinking glass').stream, match('glass jar').stream)
   assert.equal(match('milk carton').material, null)
 })
+
+test('Seattle evidence stays inside the reviewed item families', () => {
+  const sea = corpus.filter(c => c.city === 'SEA')
+  assert.equal(sea.length,5)
+  assert.ok(sea.every(c => new URL(c.source).hostname === 'www.seattle.gov'))
+  assert.ok(!sea.some(c => c.names.includes('paper cup')))
+})
