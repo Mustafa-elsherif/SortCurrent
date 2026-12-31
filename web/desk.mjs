@@ -38,6 +38,7 @@ export function desk(gallery,onResult=()=>{}) {
     onResult(null)
     preview.width=preview.height=1
     preview.hidden=true
+    $('scope').hidden=true
     $('empty').hidden=false
     $('scores').replaceChildren()
     $('result').textContent='Ready to inspect'
@@ -80,6 +81,7 @@ export function desk(gallery,onResult=()=>{}) {
         row.append(el('span',label),bar,el('strong',pct(value)))
         $('scores').append(row)
       }
+      $('scope').hidden=false
       onResult(obs,sample)
     } catch(e) {
       if(signal.aborted)return

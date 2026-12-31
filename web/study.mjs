@@ -50,7 +50,7 @@ async function domains() {
   draw()
 }
 export function study(){
-  Promise.all([evaluateQueue(),evidence(),scale()]).catch(()=>{$("budgetTitle").textContent="Some measurements are unavailable. Reload to try again."})
+  Promise.all([evaluateQueue(),evidence(),scale(),unknown()]).catch(()=>{$("budgetTitle").textContent="Some measurements are unavailable. Reload to try again."})
   domains().catch(()=>{$('domainText').textContent='Reload to retrieve the results.'})
 }
 
@@ -93,4 +93,12 @@ async function scale(){
   $('scale').replaceChildren(bar('Two-minute cutoff',run.naiveOnTime,run.unique,fmt(run.naiveOnTime)),
     bar('Reconciled',run.unique,run.unique,fmt(run.unique)))
   $('runtime').textContent=fmt(run.late)+' late records recovered and '+fmt(run.retries)+' retries suppressed across '+fmt(run.windows)+' one-minute windows. The scan and aggregation took '+run.readSeconds+' seconds. This excludes inference and ingestion.'
+}
+
+async function unknown(){
+  const stress=await read('unknown')
+  const rows=Object.entries(stress)
+  const total=k=>rows.reduce((n,[,r])=>n+r[k],0)
+  $('failures').textContent=total('stableConfident')+' of '+total('scanned')+' out-of-scope photos received at least 80% confidence and a consistent label in both views. The five-class model cannot reliably detect unknown materials. Seven near matches were excluded before this check.'
+  $('unknown').replaceChildren(...rows.map(([label,r])=>bar(label,r.stableConfident/r.scanned)))
 }
