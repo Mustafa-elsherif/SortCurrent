@@ -1,3 +1,4 @@
+import {exportLedger} from './core/export.mjs'
 import {queue} from './queue.mjs'
 import {camera} from './camera.mjs'
 import {advice} from './guidance.mjs'
@@ -36,3 +37,12 @@ route()
 const reviews=queue(gallery)
 const board=desk(gallery,advice(reviews.add))
 camera(board)
+$('download').onclick=()=>{
+  const blob=new Blob([exportLedger(reviews.book.rows())],{type:'text/csv;charset=utf-8'})
+  const url=URL.createObjectURL(blob)
+  const link=document.createElement('a')
+  link.href=url
+  link.download='sortcurrent-review.csv'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
