@@ -1,0 +1,26 @@
+{
+  "food organics": {
+    "scanned": 410,
+    "overlap": 1,
+    "confident": 108,
+    "stableConfident": 107
+  },
+  "miscellaneous trash": {
+    "scanned": 490,
+    "overlap": 5,
+    "confident": 151,
+    "stableConfident": 150
+  },
+  "textile trash": {
+    "scanned": 317,
+    "overlap": 1,
+    "confident": 115,
+    "stableConfident": 114
+  },
+  "vegetation": {
+    "scanned": 436,
+    "overlap": 0,
+    "confident": 75,
+    "stableConfident": 72
+  }
+}
