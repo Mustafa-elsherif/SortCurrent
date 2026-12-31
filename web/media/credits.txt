@@ -1,0 +1,9 @@
+ptuj.jpg • Plastic bottles for recycling (Ptuj, Slovenia). Photograph by Radulf del Maresme.
+https://commons.wikimedia.org/wiki/File:Plastic_bottles_for_recycling.jpg
+jose.jpg • Bales of PET bottles stacked (San Jose, California). Photograph by Grendelkhan.
+https://commons.wikimedia.org/wiki/File:Bales_of_PET_bottles_stacked.jpg
+Both photographs are reduced in resolution and cropped for display. The photos and
+adaptations remain CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+No endorsement is implied. Photographs are illustrations separate from the training sets.
+Inter and Space Grotesk are distributed under the SIL Open Font License.
+See inter-license.txt and space-grotesk-license.txt in this directory.

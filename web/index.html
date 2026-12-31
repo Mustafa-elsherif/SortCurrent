@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fafbf6">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Inspect a recyclable on your device. Explore a five-material field study, compare city evidence and review difficult cases.">
+  <title>SortCurrent — Material inspection</title>
+  <link rel="icon" href="media/mark.svg">
+  <link rel="preload" as="font" href="media/space-grotesk.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.mjs"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="#home"><img src="media/mark.svg" alt="" width="38" height="38">SortCurrent</a>
+  <nav aria-label="Main">
+    <a href="#home" aria-current="page">Overview</a>
+    <a href="#inspect">Inspect</a>
+    <a href="#queue">Review <span id="counter">0</span></a>
+    <a href="#study">Field study</a>
+  </nav>
+  <a class="external" href="https://github.com/Mustafa-elsherif/SortCurrent" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main" tabindex="-1">
+<section id="home" class="wrap page">
+  <div class="hero">
+    <div class="lead">
+      <p class="eyebrow"><i></i> Material inspection</p>
+      <h1>What goes<br>where<span>?</span></h1>
+      <p class="dek">Identify a material from a photo. Check local recycling rules and flag the items that need a second look.</p>
+      <div class="actions"><a class="button" href="#inspect">Inspect a photo <span>↗</span></a>
+        <a class="link" href="#study">See the results <span>→</span></a></div>
+      <p class="privacy"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="4" y="8" width="12" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2M10 12v3"/></svg>Photos stay on your device</p>
+    </div>
+    <figure class="hero-media">
+      <img id="cover" src="media/ptuj.jpg" alt="Green, blue and clear bottles separated at a recycling facility in Ptuj">
+      <figcaption><div><b id="location">Ptuj, Slovenia</b> <a id="credit" href="https://commons.wikimedia.org/wiki/File:Plastic_bottles_for_recycling.jpg">Radulf del Maresme</a></div>
+      <button id="next" aria-label="Show next photograph"><span id="number">01 / 02</span> <strong>→</strong></button></figcaption>
+    </figure>
+  </div>
+  <section class="samples">
+    <div class="row"><h2>On the sorting floor</h2><a class="link" href="#queue">Replay the set <span>→</span></a></div>
+    <p>Pick a real photograph to run the model in your browser.</p>
+    <div class="strip" id="gallery"></div>
+    <p class="credit">Field photographs by Single, Iranmanesh &amp; Raad · <a href="https://doi.org/10.24432/C5SS4G">RealWaste</a>, CC BY 4.0</p>
+  </section>
+</section>
+<section id="inspect" class="wrap page" hidden></section>
+<section id="queue" class="wrap page" hidden></section>
+<section id="study" class="wrap page" hidden></section>
+</main>
+<noscript>Enable JavaScript to run the local model and inspect the study.</noscript>
+<footer class="wrap"><span>SortCurrent &nbsp; / &nbsp; Mustafa ElSherif</span>
+  <div><a href="media/credits.txt">Photography &amp; type</a><a href="samples/CREDITS.txt">Datasets</a>
+  <a href="https://github.com/Mustafa-elsherif/SortCurrent/blob/main/SECURITY.md">Privacy</a></div>
+</footer>
+</body>
+</html>
